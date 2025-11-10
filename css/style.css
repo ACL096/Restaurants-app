@@ -1,0 +1,120 @@
+:root {
+    --primary-color: #608673;
+    --secondary-color: #080808;
+    --accent-color: #0c0c0c;
+    --text-dark: #2c3e50;
+    --text-light: #0d0d0e;
+    --bg-light: #ffffff;
+    --bg-white: #ffffff;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--bg-white);
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-dark);
+}
+
+.hero-section {
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+    color: white;
+}
+
+.hero-section h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+.navbar-dark.bg-dark {
+    background-color: var(--primary-color) !important;
+}
+
+.restaurant-card {
+    transition: transform 0.3s, box-shadow 0.3s;
+    height: 100%;
+    background-color: var(--bg-white);
+    border: 1px solid #e0e0e0;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.restaurant-image {
+    height: 200px;
+    object-fit: cover;
+}
+
+.card-title {
+    color: var(--primary-color);
+}
+
+.card-text {
+    color: var(--text-light);
+}
+
+.restaurants-section {
+    background-color: #ffffe3;
+}
+
+.search-section {
+    background-color: #ffffe3;
+}
+
+.form-section {
+    background-color: var(--bg-light);
+}
+
+#new-restaurant-form {
+    background-color: #ffffe3;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(128, 120, 120, 0.1);
+}
+
+.form-control {
+    border-color: #777676;
+}
+
+.form-control:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 0 0.2rem rgba(57, 73, 171, 0.25);
+}
+
+.btn-primary {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+footer.bg-dark {
+    background-color: var(--primary-color) !important;
+    color: white;
+}
+
+footer a {
+    color: #bbdefb !important;
+}
+
+footer a:hover {
+    color: white !important;
+}
+
+@media (max-width: 768px) {
+    .hero-section .display-4 {
+        font-size: 2rem;
+    }
+    
+    .restaurant-card {
+        margin-bottom: 1.5rem;
+    }
+}
